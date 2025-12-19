@@ -1,0 +1,339 @@
+[
+  {
+    "category": "Status Codes",
+    "question": "How many URLs have each HTTP status code?",
+    "expected_type": "count_by_group",
+    "expected_data": {
+      "200.0": 102,
+      "301.0": 7
+    },
+    "complexity": "simple"
+  },
+  {
+    "category": "Status Codes",
+    "question": "Which URLs have non-200 status codes?",
+    "expected_type": "filtered_list",
+    "expected_count": 57,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Status Codes",
+    "question": "List all URLs returning 404 errors",
+    "expected_type": "filtered_list",
+    "expected_count": 0,
+    "sample_urls": [],
+    "complexity": "simple"
+  },
+  {
+    "category": "Status Codes",
+    "question": "How many URLs are redirects (301, 302, 307, 308)?",
+    "expected_type": "count",
+    "expected_count": 7,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Title Tags",
+    "question": "How many pages have missing title tags?",
+    "expected_type": "count",
+    "expected_count": 135,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Title Tags",
+    "question": "Which pages have duplicate title tags?",
+    "expected_type": "grouped_duplicates",
+    "expected_count": 4,
+    "sample_urls": [
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "medium"
+  },
+  {
+    "category": "Title Tags",
+    "question": "Which pages have title tags longer than 60 characters?",
+    "expected_type": "filtered_list",
+    "expected_count": 6,
+    "sample_urls": [
+      "https://getspike.ai/blog/12-days-of-magi-how-spike-ai-became-the-first-truly-autonomous-marketing-engine/",
+      "https://getspike.ai/blog/beyond-a-b-testing-how-continuous-optimization-drives-24-7-growth/",
+      "https://getspike.ai/blog/beyond-instinct-the-operating-system-for-modern-marketing-teams/",
+      "https://getspike.ai/blog/is-your-martech-stack-obsolete-the-business-case-for-autonomous-ai-tools/",
+      "https://getspike.ai/blog/magi-2/"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Title Tags",
+    "question": "Which pages have title tags shorter than 30 characters?",
+    "expected_type": "filtered_list",
+    "expected_count": 3,
+    "sample_urls": [
+      "https://getspike.ai/blog/",
+      "https://getspike.ai/blog/how-spike-ai-works/",
+      "https://getspike.ai/privacy"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Title Tags",
+    "question": "What percentage of pages have optimal title length (30-60 characters)?",
+    "expected_type": "percentage",
+    "expected_value": 9.43,
+    "complexity": "simple"
+  },
+  {
+    "category": "Meta Descriptions",
+    "question": "How many pages have missing meta descriptions?",
+    "expected_type": "count",
+    "expected_count": 145,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Meta Descriptions",
+    "question": "Find all pages with duplicate meta descriptions",
+    "expected_type": "grouped_duplicates",
+    "expected_count": 4,
+    "sample_urls": [
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "medium"
+  },
+  {
+    "category": "Meta Descriptions",
+    "question": "Which pages have meta descriptions longer than 160 characters?",
+    "expected_type": "filtered_list",
+    "expected_count": 4,
+    "sample_urls": [
+      "https://getspike.ai/",
+      "https://getspike.ai/hackathon",
+      "https://getspike.ai/pricing",
+      "https://getspike.ai/privacy"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Meta Descriptions",
+    "question": "Which pages have meta descriptions shorter than 120 characters?",
+    "expected_type": "filtered_list",
+    "expected_count": 3,
+    "sample_urls": [
+      "https://getspike.ai/blog/",
+      "https://getspike.ai/blog/author/jing/",
+      "https://getspike.ai/blog/author/shrestha/"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Headings",
+    "question": "Which pages are missing H1 tags?",
+    "expected_type": "filtered_list",
+    "expected_count": 135,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Headings",
+    "question": "Find pages with duplicate H1 tags",
+    "expected_type": "grouped_duplicates",
+    "expected_count": 4,
+    "sample_urls": [
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "medium"
+  },
+  {
+    "category": "Headings",
+    "question": "Which pages have H1 tags longer than 70 characters?",
+    "expected_type": "filtered_list",
+    "expected_count": 4,
+    "sample_urls": [
+      "https://getspike.ai/blog/",
+      "https://getspike.ai/blog/12-days-of-magi-how-spike-ai-became-the-first-truly-autonomous-marketing-engine/",
+      "https://getspike.ai/blog/is-your-martech-stack-obsolete-the-business-case-for-autonomous-ai-tools/",
+      "https://getspike.ai/blog/the-science-of-authenticity-a-data-driven-guide-to-saas-brand-differentiation/"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Content Quality",
+    "question": "Which pages have less than 300 words (thin content)?",
+    "expected_type": "filtered_list",
+    "expected_count": 90,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Content Quality",
+    "question": "What is the average word count across all pages?",
+    "expected_type": "average",
+    "expected_value": 176.29,
+    "complexity": "simple"
+  },
+  {
+    "category": "Content Quality",
+    "question": "Which pages have readability scores below 60?",
+    "expected_type": "filtered_list",
+    "expected_count": 0,
+    "sample_urls": [],
+    "complexity": "simple"
+  },
+  {
+    "category": "Technical SEO",
+    "question": "How many pages are missing canonical tags?",
+    "expected_type": "count",
+    "expected_count": 145,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "simple"
+  },
+  {
+    "category": "Technical SEO",
+    "question": "Which pages have response times over 3 seconds?",
+    "expected_type": "filtered_list",
+    "expected_count": 0,
+    "sample_urls": [],
+    "complexity": "simple"
+  },
+  {
+    "category": "Links",
+    "question": "Which pages have more than 50 external outlinks?",
+    "expected_type": "filtered_list",
+    "expected_count": 0,
+    "sample_urls": [],
+    "complexity": "simple"
+  },
+  {
+    "category": "Compound",
+    "question": "Which URLs do not use HTTPS and have title tags longer than 60 characters?",
+    "expected_type": "filtered_list",
+    "expected_count": 0,
+    "sample_urls": [],
+    "complexity": "medium"
+  },
+  {
+    "category": "Compound",
+    "question": "How many pages are missing either title tags or meta descriptions?",
+    "expected_type": "count",
+    "expected_count": 145,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "medium"
+  },
+  {
+    "category": "Aggregation",
+    "question": "Group pages by URL depth (number of slashes)",
+    "expected_type": "count_by_group",
+    "expected_data": {
+      "3": 22,
+      "4": 27,
+      "5": 30,
+      "6": 44,
+      "7": 13,
+      "8": 14,
+      "9": 1,
+      "10": 8
+    },
+    "complexity": "medium"
+  },
+  {
+    "category": "Aggregation",
+    "question": "Provide statistical summary of word counts and title lengths",
+    "expected_type": "statistics",
+    "expected_data": {
+      "avg_word_count": 176.29,
+      "median_word_count": 0.0,
+      "avg_title_length": 10.59,
+      "median_title_length": 0.0
+    },
+    "complexity": "medium"
+  },
+  {
+    "category": "Edge Cases",
+    "question": "Which pages have a status code of 999?",
+    "expected_type": "filtered_list",
+    "expected_count": 0,
+    "sample_urls": [],
+    "complexity": "simple",
+    "note": "Should return empty result"
+  },
+  {
+    "category": "Edge Cases",
+    "question": "How many total URLs are in the dataset?",
+    "expected_type": "count",
+    "expected_count": 159,
+    "complexity": "simple"
+  },
+  {
+    "category": "Edge Cases",
+    "question": "Find pages where (status is 200 AND title longer than 60) OR word count less than 300",
+    "expected_type": "filtered_list",
+    "expected_count": 96,
+    "sample_urls": [
+      "http://getspike.ai/",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about",
+      "http://getspike.ai/about"
+    ],
+    "complexity": "hard"
+  }
+]

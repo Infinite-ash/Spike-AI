@@ -1,0 +1,73 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "SpikeAIResponse",
+    "type": "object",
+    "properties": {
+        "meta": {
+            "type": "object",
+            "properties": {
+                "request_id": {
+                    "type": "string"
+                },
+                "source": {
+                    "type": "string",
+                    "enum": [
+                        "ga4",
+                        "seo",
+                        "fusion"
+                    ]
+                },
+                "propertyId": {
+                    "type": "string"
+                },
+                "timestamp": {
+                    "type": "string"
+                },
+                "timings": {
+                    "type": "object",
+                    "properties": {
+                        "llm_ms": {
+                            "type": "number"
+                        },
+                        "ga4_ms": {
+                            "type": "number"
+                        },
+                        "total_ms": {
+                            "type": "number"
+                        }
+                    }
+                }
+            },
+            "required": [
+                "request_id",
+                "source",
+                "timestamp"
+            ]
+        },
+        "rows": {
+            "type": "array",
+            "items": {
+                "type": "object"
+            }
+        },
+        "insights": {
+            "type": "string"
+        },
+        "partial": {
+            "type": "boolean"
+        },
+        "errors": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        }
+    },
+    "required": [
+        "meta",
+        "rows",
+        "insights",
+        "partial",
+        "errors"
+    ]
+}

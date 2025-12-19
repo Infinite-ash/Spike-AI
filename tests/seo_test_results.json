@@ -1,0 +1,524 @@
+[
+  {
+    "test": "How many URLs have each HTTP status code?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "47e6d2fc-ed4a-436a-b020-a1da4c1caefc",
+        "source": "error",
+        "timestamp": "1766074011.8720767"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which URLs have non-200 status codes?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "2a836e98-c2c1-48d0-a4d1-7cf4cd601ece",
+        "source": "error",
+        "timestamp": "1766074013.901932"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "List all URLs returning 404 errors",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "39c959da-e0a0-46eb-8c7e-7e9d1293411a",
+        "source": "error",
+        "timestamp": "1766074015.9662116"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "How many URLs are redirects (301, 302, 307, 308)?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "41ffdbdc-5e1a-49b0-944f-8f961334098c",
+        "source": "error",
+        "timestamp": "1766074018.054268"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "How many pages have missing title tags?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "c222787d-105d-40cc-adc9-5376afff37f6",
+        "source": "error",
+        "timestamp": "1766074020.0857685"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have duplicate title tags?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "57e890c3-f7d2-458e-98b8-380a4fd9bceb",
+        "source": "error",
+        "timestamp": "1766074022.1339467"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have title tags longer than 60 characters?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "b175db1d-c903-43fd-a136-91f451eaac08",
+        "source": "error",
+        "timestamp": "1766074024.2024753"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have title tags shorter than 30 characters?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "011a08da-e4a0-4e5e-9ece-1881f50de846",
+        "source": "error",
+        "timestamp": "1766074026.247714"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "What percentage of pages have optimal title length (30-60 characters)?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "0fcbcb7b-4b63-41f6-8f5d-f8e602e9bd23",
+        "source": "error",
+        "timestamp": "1766074028.2884235"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "How many pages have missing meta descriptions?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "680b2a8b-aa0b-403e-8592-6b6ebb326aac",
+        "source": "error",
+        "timestamp": "1766074030.3182344"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Find all pages with duplicate meta descriptions",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "adf507ab-327f-448e-9f80-c019994cdbaa",
+        "source": "error",
+        "timestamp": "1766074032.3596065"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have meta descriptions longer than 160 characters?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "16550919-c111-463c-a137-69e59b7e8387",
+        "source": "error",
+        "timestamp": "1766074034.4125803"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have meta descriptions shorter than 120 characters?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "70ed69cc-0028-4f11-b6e7-21ddac39bf24",
+        "source": "error",
+        "timestamp": "1766074036.4842412"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages are missing H1 tags?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "c5546b57-0ef0-4f79-a273-0bae0da0e762",
+        "source": "error",
+        "timestamp": "1766074038.5485172"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Find pages with duplicate H1 tags",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "dd9610a2-4299-4b2c-8621-451020734f82",
+        "source": "error",
+        "timestamp": "1766074040.6124825"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have H1 tags longer than 70 characters?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "8d2c2473-032a-4018-aff0-3c8454874af1",
+        "source": "error",
+        "timestamp": "1766074042.6489925"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have less than 300 words (thin content)?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "cbd01c9f-8d6a-4827-a772-180419bc0642",
+        "source": "error",
+        "timestamp": "1766074044.7170088"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "What is the average word count across all pages?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "e25bfbb5-64d3-47a3-b22f-7faf90f272b2",
+        "source": "error",
+        "timestamp": "1766074046.7724395"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have readability scores below 60?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "27574065-7470-4512-b9a0-6c4a43b64121",
+        "source": "error",
+        "timestamp": "1766074048.830542"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "How many pages are missing canonical tags?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "75209041-a56d-4346-b94e-73b21346a5f1",
+        "source": "error",
+        "timestamp": "1766074050.8941586"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have response times over 3 seconds?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "9e5bee41-8cf7-47ef-bd25-912f46bb657c",
+        "source": "error",
+        "timestamp": "1766074052.959573"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have more than 50 external outlinks?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "879ad18c-73c6-4c15-a12c-b831a3a1fe73",
+        "source": "error",
+        "timestamp": "1766074055.0462701"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which URLs do not use HTTPS and have title tags longer than 60 characters?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "065e297d-292d-4943-802b-b8666320cb1a",
+        "source": "error",
+        "timestamp": "1766074057.1074545"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "How many pages are missing either title tags or meta descriptions?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "76af1658-0b61-4711-bb47-6d3fd8e1632d",
+        "source": "error",
+        "timestamp": "1766074059.1625662"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Group pages by URL depth (number of slashes)",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "6e6ffda7-f900-48c2-8f16-66fdbd88457c",
+        "source": "error",
+        "timestamp": "1766074061.2098186"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Provide statistical summary of word counts and title lengths",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "7c9c45c3-bfe1-44aa-adbd-999c350b0482",
+        "source": "error",
+        "timestamp": "1766074063.2441568"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Which pages have a status code of 999?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "b8655d38-0bed-40cf-9874-66c5ecb306ab",
+        "source": "error",
+        "timestamp": "1766074065.2819126"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "How many total URLs are in the dataset?",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "dce32a7f-610c-40b4-a5d9-d494dc10118f",
+        "source": "error",
+        "timestamp": "1766074067.3449967"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  },
+  {
+    "test": "Find pages where (status is 200 AND title longer than 60) OR word count less than 300",
+    "status": "FAILED",
+    "reason": "Wrong agent routed",
+    "response": {
+      "meta": {
+        "request_id": "611afdf2-2c3b-4c8f-b6de-54d6f1ef5f6e",
+        "source": "error",
+        "timestamp": "1766074069.3936207"
+      },
+      "rows": [],
+      "insights": "",
+      "partial": false,
+      "errors": [
+        "Empty query provided"
+      ]
+    }
+  }
+]

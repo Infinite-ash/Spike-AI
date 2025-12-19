@@ -1,0 +1,23 @@
+# Credentials and Secrets
+credentials.json
+.env
+*.pem
+
+# Python & Venv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Logs
+*.log
+server.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
